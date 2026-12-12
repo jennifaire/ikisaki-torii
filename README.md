@@ -4,6 +4,7 @@
 #
 # development log
 
+# 2026
 ## dec 11th - created database.py & connected postgreSQL with python using psycopg
 ## nov 13th - created save_a_place.py & travel_alerts.py to build save location framework & transit alerts, respectively.
 ## nov 6th - created tokyo_weather.py to begin API weather requests 
